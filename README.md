@@ -4,7 +4,7 @@
 
 [![MaiBot](https://img.shields.io/badge/MaiBot-1.0.0~3.99.99-blue.svg)](https://github.com/MorphieEndless/maibot-shuyushi-slayer)
 [![SDK](https://img.shields.io/badge/Plugin--SDK-2.5.1~2.99.99-green.svg)](https://github.com/MorphieEndless/maibot-shuyushi-slayer)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 ***
 
